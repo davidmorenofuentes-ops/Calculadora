@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Calculadora</string>
+    <string name="btn_siete">7</string>
+    <string name="btn_ocho">8</string>
+    <string name="btn_nueve">9</string>
+    <string name="btn_seis">6</string>
+    <string name="btn_cinco">5</string>
+    <string name="btn_cuatro">4</string>
+    <string name="btn_tres">3</string>
+    <string name="btn_dos">2</string>
+    <string name="btn_uno">1</string>
+    <string name="btn_cero">0</string>
+    <string name="btn_coma">,</string>
+    <string name="btn_posneg">+/-</string>
+    <string name="btn_div">/</string>
+    <string name="btn_mult">X</string>
+    <string name="btn_sum">+</string>
+    <string name="btn_resta">-</string>
+    <string name="btn_resultado">=</string>
+    <string name="btn_borrar">del</string>
+    <string name="btn_clear">C</string>
+    <string name="btn_porcentaje">%</string>
+
+
+
+</resources>

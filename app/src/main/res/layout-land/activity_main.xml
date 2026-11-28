@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black">
+
+    <TextView
+        android:id="@+id/txtConsola"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textSize="20dp"
+        android:textColor="@color/white"
+        app:layout_constraintBottom_toTopOf="@+id/guideline10"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/guideline8" />
+
+    <GridLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:columnCount="7"
+        android:rowCount="5"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/guideline10">
+
+        <Button
+            android:id="@+id/btnparabrir"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="("
+            android:backgroundTint="@color/lightgrey"/>
+        <Button
+            android:id="@+id/btnsin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="sin"
+            android:backgroundTint="@color/orange"/>
+        <Button
+            android:id="@+id/btnpi"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="π"
+            android:backgroundTint="@color/orange"/>
+        <Button
+            android:id="@+id/btndel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_borrar"
+            android:backgroundTint="@color/lightgrey"/>
+        <Button
+            android:id="@+id/btnc"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_clear"
+            android:backgroundTint="@color/lightgrey"/>
+
+        <Button
+            android:id="@+id/btnciento"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_porcentaje"
+            android:backgroundTint="@color/lightgrey"/>
+        <Button
+            android:id="@+id/btndiv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_div"
+            android:backgroundTint="@color/orange"/>
+        <Button
+            android:id="@+id/btnparcerrar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=")"
+            android:backgroundTint="@color/lightgrey"/>
+        <Button
+            android:id="@+id/btncos"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="cos"
+            android:backgroundTint="@color/orange"/>
+        <Button
+            android:id="@+id/btnraiz"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ⁿ√x"
+            android:backgroundTint="@color/orange"/>
+
+        <Button
+            android:id="@+id/btn7"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_siete"
+            android:backgroundTint="@color/grey"/>
+
+        <Button
+            android:id="@+id/btn8"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_ocho"
+            android:backgroundTint="@color/grey"/>
+
+        <Button
+            android:id="@+id/btn9"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_nueve"
+            android:backgroundTint="@color/grey"/>
+
+        <Button
+            android:id="@+id/btnmult"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_mult"
+            android:backgroundTint="@color/orange" />
+
+        <Button
+            android:id="@+id/btnmod"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="mod"
+            android:backgroundTint="@color/orange"/>
+
+        <Button
+            android:id="@+id/btntan"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="tan"
+            android:backgroundTint="@color/orange"/>
+
+        <Button
+            android:id="@+id/btnpotencia"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="xⁿ"
+            android:backgroundTint="@color/orange"/>
+
+        <Button
+            android:id="@+id/btn4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_cuatro"
+            android:backgroundTint="@color/grey" />
+
+        <Button
+            android:id="@+id/btn5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_cinco"
+            android:backgroundTint="@color/grey"/>
+
+        <Button
+            android:id="@+id/btn6"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_seis"
+            android:backgroundTint="@color/grey"/>
+
+        <Button
+            android:id="@+id/btnresta"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/orange"
+            android:text="@string/btn_resta"/>
+
+        <Button
+            android:id="@+id/btnEXP"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/orange"
+            android:text="EXP" />
+
+        <Button
+            android:id="@+id/btnfact"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="x!"
+            android:backgroundTint="@color/orange"/>
+
+        <Button
+            android:id="@+id/btnlog"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="log"
+            android:backgroundTint="@color/orange"/>
+
+        <Button
+            android:id="@+id/btn1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_uno"
+            android:backgroundTint="@color/grey"/>
+
+        <Button
+            android:id="@+id/btn2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/grey"
+            android:text="@string/btn_dos" />
+
+        <Button
+            android:id="@+id/btn3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_tres"
+            android:backgroundTint="@color/grey"/>
+
+        <Button
+            android:id="@+id/btnsuma"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_sum"
+            android:backgroundTint="@color/orange"/>
+
+        <Button
+            android:id="@+id/btnreverso"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="1/x"
+            android:backgroundTint="@color/orange"/>
+
+        <Button
+            android:id="@+id/btnpotenciadiez"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/orange"
+            android:text="10ⁿ" />
+        <Button
+            android:id="@+id/btnln"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ln"
+            android:backgroundTint="@color/orange"/>
+
+        <Button
+            android:id="@+id/btnposneg"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_posneg"
+            android:backgroundTint="@color/grey"/>
+        <Button
+            android:id="@+id/btn0"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_cero"
+            android:backgroundTint="@color/grey"/>
+        <Button
+            android:id="@+id/btncoma"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_coma"
+            android:backgroundTint="@color/grey"/>
+        <Button
+            android:id="@+id/btnresult"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/orange"
+            android:text="@string/btn_resultado"/>
+
+    </GridLayout>
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline8"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_begin="16dp" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline10"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_begin="121dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
